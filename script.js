@@ -2,6 +2,8 @@ const userInput = document.querySelector('#userinput')
 const checkingBtn = document.querySelector('#checking-btn')
 const from = document.querySelector('form')
 const output = document.querySelector('.output')
+let list = document.createElement('ol')
+
 
 // button clicks
 checkingBtn.addEventListener('click', (e) => {
@@ -18,8 +20,8 @@ function gameBegins() {
 
 // checking the fizz buzz and fizzbuzz
 function checkingFizzBuzz(num) {
-  //creation of ordered element
-  let list = document.createElement('ol')
+  // removed previous contents
+  list.innerHTML = ''
   list.classList.add('list-container')
   for (let i = 1; i <= num; i++) {
     // list element creation
