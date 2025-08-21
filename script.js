@@ -1,6 +1,7 @@
 const userInput = document.querySelector('#userinput')
 const checkingBtn = document.querySelector('#checking-btn')
 const from = document.querySelector('form')
+const output = document.querySelector('.output')
 
 // button clicks
 checkingBtn.addEventListener('click', (e) => {
@@ -17,17 +18,21 @@ function gameBegins() {
 
 // checking the fizz buzz and fizzbuzz
 function checkingFizzBuzz(num) {
+  let list = document.createElement('ol')
   for (let i = 1; i <= num; i++) {
+    let li = document.createElement('li')
     if (i % 3 == 0 && i % 5 == 0) {
-      console.log(i, 'Fizz Buzz')
+      li.textContent = 'Fizz Buzz'
     } else if (i % 5 == 0) {
-      console.log(i, 'Buzz')
+      li.textContent = 'Buzz'
     } else if (i % 3 == 0) {
-      console.log(i, 'Fizz')
+      li.textContent = 'Fizz'
     } else {
-      console.log(i)
+      li.textContent = ''
     }
+    list.appendChild(li)
   }
+  output.appendChild(list)
 }
 
 
