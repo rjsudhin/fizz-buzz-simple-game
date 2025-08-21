@@ -20,6 +20,7 @@ function gameBegins() {
 function checkingFizzBuzz(num) {
   //creation of ordered element
   let list = document.createElement('ol')
+  list.classList.add('list-container')
   for (let i = 1; i <= num; i++) {
     // list element creation
     let li = document.createElement('li')
