@@ -1,0 +1,46 @@
+const userInput = document.querySelector('#userinput')
+const checkingBtn = document.querySelector('#checking-btn')
+const from = document.querySelector('form')
+
+checkingBtn.addEventListener('click', (e) => {
+  gameBegins()
+  // stop the form submisson
+  e.preventDefault()
+})
+
+function gameBegins() {
+  let inputResult = checkingUserInput()
+  checkingFizzBuzz(inputResult)
+}
+
+function checkingFizzBuzz(num) {
+  for (let i = 1; i <= num; i++) {
+    if (i % 3 == 0 && i % 5 == 0) {
+      console.log(i, 'Fizz Buzz')
+    } else if (i % 5 == 0) {
+      console.log(i, 'Buzz')
+    } else if (i % 3 == 0) {
+      console.log(i, 'Fizz')
+    } else {
+      console.log(i)
+    }
+  }
+}
+
+function checkingUserInput() {
+  if (userInput.value != '') {
+    let num = +userInput.value
+    if (num < 20) {
+      console.log('we get a limit')
+      if (userInput.classList.contains('wrong')) {
+        userInput.classList.remove('wrong')
+      }
+      userInput.classList.add('write')
+      return num
+
+    } else {
+      userInput.classList.add('wrong')
+    }
+  }
+
+}
