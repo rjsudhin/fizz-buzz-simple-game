@@ -38,6 +38,12 @@ function checkingFizzBuzz(num) {
     list.appendChild(li)
   }
   output.appendChild(list)
+  resetAgain()
+}
+
+function resetAgain() {
+  userInput.value = ''
+  userInput.focus()
 }
 
 
