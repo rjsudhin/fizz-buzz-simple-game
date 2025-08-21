@@ -25,13 +25,13 @@ function checkingFizzBuzz(num) {
     // list element creation
     let li = document.createElement('li')
     if (i % 3 == 0 && i % 5 == 0) {
-      li.textContent = 'Fizz Buzz'
+      li.textContent = i + ' Fizz Buzz'
     } else if (i % 5 == 0) {
-      li.textContent = 'Buzz'
+      li.textContent = i + ' Buzz'
     } else if (i % 3 == 0) {
-      li.textContent = 'Fizz'
+      li.textContent = i + ' Fizz'
     } else {
-      li.textContent = ''
+      li.textContent = i
     }
     list.appendChild(li)
   }
