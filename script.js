@@ -18,8 +18,10 @@ function gameBegins() {
 
 // checking the fizz buzz and fizzbuzz
 function checkingFizzBuzz(num) {
+  //creation of ordered element
   let list = document.createElement('ol')
   for (let i = 1; i <= num; i++) {
+    // list element creation
     let li = document.createElement('li')
     if (i % 3 == 0 && i % 5 == 0) {
       li.textContent = 'Fizz Buzz'
