@@ -2,17 +2,20 @@ const userInput = document.querySelector('#userinput')
 const checkingBtn = document.querySelector('#checking-btn')
 const from = document.querySelector('form')
 
+// button clicks
 checkingBtn.addEventListener('click', (e) => {
   gameBegins()
   // stop the form submisson
   e.preventDefault()
 })
 
+// game starting
 function gameBegins() {
   let inputResult = checkingUserInput()
   checkingFizzBuzz(inputResult)
 }
 
+// checking the fizz buzz and fizzbuzz
 function checkingFizzBuzz(num) {
   for (let i = 1; i <= num; i++) {
     if (i % 3 == 0 && i % 5 == 0) {
@@ -27,6 +30,8 @@ function checkingFizzBuzz(num) {
   }
 }
 
+
+// checking the user input value 
 function checkingUserInput() {
   if (userInput.value != '') {
     let num = +userInput.value
